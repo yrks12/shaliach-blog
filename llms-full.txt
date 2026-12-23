@@ -6,7 +6,7 @@ Shaliach is a paid product, for businesses only. It is a team of Claude Code age
 
 - We install it and do the first setup. Setup starts from $5,000; the exact scope is quoted on the call.
 - Claude usage is separate, billed by Anthropic. For business use we can set it up on your own Anthropic API account.
-- Server: Ubuntu 24.04, Debian 12 or macOS. Coming to Windows and Android.
+- Server: Ubuntu 24.04, Debian 12 or macOS. Windows: set up with us (https://shaliach.me/book/). Android is coming.
 - Independent project, not affiliated with or endorsed by Anthropic.
 - Book a demo: https://shaliach.me/book/
 - Product site: https://shaliach.me/
