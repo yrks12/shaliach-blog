@@ -54,7 +54,7 @@ Pick one recurring job you can check yourself, such as following up open quotes.
 
 ### Where Shaliach stands on those questions
 
-Shaliach is a paid product, for businesses only. You talk to one chief-of-staff agent, and it hires the others a job needs. Each gets its own browser and terminal that you can watch. Risky steps stop at an approval card on your phone. We install it on a Mac or a server you control, and there are Mac and iPhone apps plus a web board. Windows and Android are coming. Setup starts from $5,000, installed for you, with the exact scope quoted on a call. Claude usage is separate, billed by Anthropic. For business use we can set it up on your own Anthropic API account.
+Shaliach is a paid product, for businesses only. You talk to one chief-of-staff agent, and it hires the others a job needs. Each gets its own browser and terminal that you can watch. Risky steps stop at an approval card on your phone. We install it on a Mac or a server you control, and there are Mac and iPhone apps plus a web board. Windows: set up with us (https://shaliach.me/book/?utm_source=blog&utm_medium=post&utm_campaign=2026-12-23-ai-chief-of-staff-what-to-ask). Android is coming. Setup starts from $5,000, installed for you, with the exact scope quoted on a call. Claude usage is separate, billed by Anthropic. For business use we can set it up on your own Anthropic API account.
 
 The limits, so you hear them from us: the approval cards are not a sandbox, and the machine it runs on is yours to look after. If you want something that works in five minutes with nothing to maintain, a hosted assistant will suit you better. Here is how the options compare (https://blog.shaliach.me/ai-agents-for-business-compared/), and what our own team's record shows (https://shaliach.me/proof/).
 
@@ -2170,7 +2170,7 @@ https://blog.shaliach.me/he/2026-12-23-ai-chief-of-staff-what-to-ask/
 
 ### איפה שליח עומד בשאלות האלה
 
-שליח הוא מוצר בתשלום, לעסקים בלבד. אתם מדברים עם סוכן אחד, ראש המטה, והוא מגייס את הסוכנים שהמשימה דורשת. לכל אחד דפדפן ומסוף משלו, ואפשר לצפות בהם. צעדים מסוכנים נעצרים בכרטיס אישור בטלפון. אנחנו מתקינים אותו על Mac או על שרת שבשליטתכם, ויש אפליקציות ל-Mac ול-iPhone ולוח בדפדפן. תמיכה ב-Windows וב-Android בדרך. ההקמה מתחילה ב-5,000 דולר כולל התקנה, ההיקף המדויק מתומחר בשיחה. השימוש ב-Claude הוא נפרד, בחיוב של Anthropic. לשימוש עסקי אנחנו יכולים להגדיר אותו על חשבון API משלכם ב-Anthropic.
+שליח הוא מוצר בתשלום, לעסקים בלבד. אתם מדברים עם סוכן אחד, ראש המטה, והוא מגייס את הסוכנים שהמשימה דורשת. לכל אחד דפדפן ומסוף משלו, ואפשר לצפות בהם. צעדים מסוכנים נעצרים בכרטיס אישור בטלפון. אנחנו מתקינים אותו על Mac או על שרת שבשליטתכם, ויש אפליקציות ל-Mac ול-iPhone ולוח בדפדפן. ב-Windows: אנחנו מתקינים לכם (https://shaliach.me/book/?utm_source=blog&utm_medium=post&utm_campaign=2026-12-23-ai-chief-of-staff-what-to-ask). Android בדרך. ההקמה מתחילה ב-5,000 דולר כולל התקנה, ההיקף המדויק מתומחר בשיחה. השימוש ב-Claude הוא נפרד, בחיוב של Anthropic. לשימוש עסקי אנחנו יכולים להגדיר אותו על חשבון API משלכם ב-Anthropic.
 
 ואלה המגבלות, שתשמעו אותן מאיתנו: כרטיסי האישור אינם סביבה מבודדת (sandbox), ואת המחשב שעליו המערכת רצה צריך לתחזק. מי שמחפש משהו שעובד תוך חמש דקות בלי תחזוקה, יסתדר טוב יותר עם עוזר שמתארח בענן. כאן אפשר לראות איך האפשרויות נראות זו מול זו (https://blog.shaliach.me/he/ai-agents-for-business-compared/), וכאן מה מראה התיעוד של הצוות שלנו (https://shaliach.me/proof/) (באנגלית).
 
