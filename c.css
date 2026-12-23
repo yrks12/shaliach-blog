@@ -1,0 +1,52 @@
+/* Concept C: tokens, header, footer and shared parts. Every page on C loads this first. */
+:root{--paper:#f3f5f1;--white:#fff;--ink:#121c16;--mute:#4d5a52;--line:#ccd4cc;--green:#11382a;--green-mute:#b7cbbf;--sun:#ffcb2f;--head:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;--body:"Schibsted Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid #1c6b4c;outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--head);line-height:1.04;letter-spacing:-.018em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.6vw,4.6rem);font-weight:800;line-height:.98}
+h2{font-size:clamp(2.1rem,4.2vw,3.3rem);font-weight:800}
+h3{font-size:1.45rem;font-weight:600;line-height:1.18}
+section{padding:64px 0}
+.btn{display:inline-block;background:var(--sun);color:var(--ink);font:700 1.05rem var(--body);text-decoration:none;padding:16px 28px;border-radius:6px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.sm{padding:9px 16px;font-size:.95rem;box-shadow:3px 3px 0 var(--ink)}
+.note{color:var(--mute);font-size:.95rem}
+.demo-tag{display:inline-block;font:700 .78rem var(--body);background:var(--ink);color:#fff;border-radius:3px;padding:2px 8px;margin-inline-end:8px;vertical-align:2px}
+
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:26px;padding-top:16px;padding-bottom:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 1.35rem var(--head);text-decoration:none;margin-inline-end:auto}
+.logo img{width:30px;height:30px}
+nav{display:flex;gap:22px;font-size:.98rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+
+figcaption{color:var(--mute);font-size:.9rem;margin-top:12px}
+
+.screen{background:#000;border-radius:12px;overflow:hidden}
+.screen img{width:100%}
+.sub{font-size:1.2rem;margin-top:14px;max-width:34em}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{font:600 1.25rem var(--head);cursor:pointer}
+details p{margin-top:10px;color:var(--mute)}
+
+footer{padding:40px 0 48px;font-size:.93rem;color:var(--mute)}
+footer p{margin-bottom:10px}
+footer a{display:inline-block;padding:2px 0}
+
+@media (max-width:860px){
+ body{font-size:17px}
+ .wrap{padding:0 20px}
+ section{padding:44px 0}
+ header .wrap{gap:12px}
+ nav{display:none}
+ .sub{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+html[lang=he]{--head:"Heebo",system-ui,sans-serif;--body:"Heebo",system-ui,sans-serif}
+html[lang=he] h1,html[lang=he] h2,html[lang=he] h3{letter-spacing:0;line-height:1.12}

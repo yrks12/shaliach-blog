@@ -1,0 +1,29 @@
+/* blog.shaliach.me only: what a post and the post list need on top of c.css and site.css.
+   Logical properties throughout, so the Hebrew pages need no second stylesheet. */
+.byline{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.95rem}
+main .byline{margin:0 0 22px}
+.byline .face{width:36px;height:36px;flex:none}
+.byline b{color:var(--fg);font-weight:600}
+.ai{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:1px 10px;font-size:.85rem}
+.post{max-width:68ch}
+main .post p,main .post li{margin:0 0 16px}
+main .post h2{margin:34px 0 12px}
+main .post h3{margin:26px 0 10px}
+main .post blockquote{margin:0 0 18px;padding:12px 16px;border-inline-start:3px solid var(--accent);background:var(--card)}
+main .post blockquote p{margin:0}
+.intro{padding:8px 0 4px}
+.posts{display:grid;gap:14px}
+main ul.posts{list-style:none;padding:0;margin:0}
+main ul.posts li{margin:0}
+main ul.posts .card{padding:0}
+main ul.posts a{display:block;padding:18px 20px;color:var(--fg);text-decoration:none}
+main ul.posts a:hover h3{color:var(--accent);text-decoration:underline}
+.posts time{display:block;font-size:.85rem;color:var(--muted);margin:0 0 6px}
+main ul.posts p{margin:0}
+.try{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:22px 24px;margin:40px 0 20px}
+main .try h2{margin:0 0 12px}
+.try .row{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:8px}
+html[dir=rtl] pre,html[dir=rtl] code{direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] pre{text-align:left}
+/* Seven links, the language switch and the button do not fit beside the logo below this. */
+@media (max-width:1000px){header nav{display:none}}
