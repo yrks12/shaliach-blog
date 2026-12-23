@@ -1735,7 +1735,7 @@ Watch and take over | Watch any agent's screen live, and take it over. | "Open y
 
 A fixed location per agent | Yes: each agent's computer can have its own VPN. | Not described. | Not described. | Not described. |
 
-Where you talk to it | iPhone and Mac apps (Windows coming), and a web board. | ChatGPT (desktop, web, mobile), Slack, Teams. | Desktop and iOS apps (beta). | iOS, Android, muse.ai, WhatsApp. |
+Where you talk to it | iPhone and Mac apps (Windows: set up with us (https://shaliach.me/book/?utm_source=blog&utm_medium=post&utm_campaign=2026-10-08-compare); Android coming), and a web board. | ChatGPT (desktop, web, mobile), Slack, Teams. | Desktop and iOS apps (beta). | iOS, Android, muse.ai, WhatsApp. |
 
 How you get it | Shaliach for Business: we install it on your machine and do the first setup with you. | In ChatGPT Pro, Business Premium and Enterprise plans. | With SuperGrok plans or paid Cursor plans; usage is separate. | "Free for most of what people need", with paid plans; US first. |
 
@@ -3865,7 +3865,7 @@ https://blog.shaliach.me/he/ai-agents-for-business-compared/
 
 מיקום קבוע לכל סוכן | כן: לכל מחשב של סוכן יכול להיות VPN משלו. | לא מתואר. | לא מתואר. | לא מתואר. |
 
-איפה מדברים איתו | אפליקציות לאייפון ולמק (Windows בקרוב), ולוח באתר. | ‏ChatGPT (מחשב, אתר, נייד), Slack, Teams. | אפליקציה למחשב ולאייפון (בטא). | ‏iOS, אנדרואיד, אתר, WhatsApp. |
+איפה מדברים איתו | אפליקציות לאייפון ולמק (ב-Windows: אנחנו מתקינים לכם (https://shaliach.me/book/?utm_source=blog&utm_medium=post&utm_campaign=2026-10-08-compare); Android בדרך), ולוח באתר. | ‏ChatGPT (מחשב, אתר, נייד), Slack, Teams. | אפליקציה למחשב ולאייפון (בטא). | ‏iOS, אנדרואיד, אתר, WhatsApp. |
 
 איך משיגים | שליח לעסקים: אנחנו מתקינים אצלכם ועושים איתכם את ההגדרה הראשונה. | במנויי ChatGPT Pro, Business Premium ו־Enterprise. | עם מנויי SuperGrok או Cursor בתשלום; השימוש נספר בנפרד. | חינם לרוב השימושים, עם מנויים בתשלום; בארה"ב קודם. |
 
