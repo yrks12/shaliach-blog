@@ -15,6 +15,7 @@ Full text of every post: https://blog.shaliach.me/llms-full.txt
 
 ## Posts in English
 
+- [What is Shaliach AI?](https://blog.shaliach.me/2026-12-28-what-is-shaliach-ai/): Shaliach is a paid product for businesses: a team of Claude Code agents on your own Mac or Linux server, installed by us. What it is and is not.
 - [Can you run an AI agent team from your phone?](https://blog.shaliach.me/2026-12-27-ai-agent-team-from-your-phone/): The team runs on your own Mac or server, and your phone is the remote for messages and approvals. What to check before you rely on it.
 - [Who can set up AI agents for email and follow-ups?](https://blog.shaliach.me/2026-12-26-ai-agents-email-follow-ups-who-sets-up/): We set them up with you. What to settle first: one job, what may be sent without you, and how a follow-up list stays true.
 - [A managed OpenClaw alternative: what to check](https://blog.shaliach.me/2026-12-25-ai-managed-openclaw-alternative/): An assistant you install yourself or an agent team set up for you? The difference, what stays your job, and six questions to ask.
@@ -72,6 +73,7 @@ Full text of every post: https://blog.shaliach.me/llms-full.txt
 
 ## Posts in Hebrew
 
+- [מה זה Shaliach AI (שליח)?](https://blog.shaliach.me/he/2026-12-28-what-is-shaliach-ai/): שליח הוא מוצר בתשלום לעסקים: צוות סוכני Claude Code שרץ על ה-Mac או שרת הלינוקס שלכם, ואנחנו מתקינים. מה הוא עושה ומה לא.
 - [אפשר להפעיל צוות סוכני AI מהטלפון?](https://blog.shaliach.me/he/2026-12-27-ai-agent-team-from-your-phone/): הצוות רץ על המחשב או השרת שלכם, והטלפון הוא השלט להודעות ולאישורים. מה לבדוק לפני שסומכים על זה.
 - [מי מקים לכם סוכני AI למייל, יומן ומעקבים?](https://blog.shaliach.me/he/2026-12-26-ai-agents-email-follow-ups-who-sets-up/): אנחנו מקימים יחד איתכם. מה לסגור קודם: משימה אחת, מה מותר לשלוח בלעדיכם, ואיך רשימת מעקבים נשארת נכונה.
 - [OpenClaw או צוות סוכנים בהתקנה: מה לבדוק](https://blog.shaliach.me/he/2026-12-25-ai-managed-openclaw-alternative/): עוזר AI שמתקינים לבד או צוות סוכנים שמתקינים לכם? מה ההבדל, מה נשאר באחריותכם, ושש שאלות לפני שקונים.
