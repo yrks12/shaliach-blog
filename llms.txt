@@ -15,6 +15,7 @@ Full text of every post: https://blog.shaliach.me/llms-full.txt
 
 ## Posts in English
 
+- [Managed OpenClaw alternative: the handover test](https://blog.shaliach.me/2027-01-01-managed-ai-agents-handover-test/): Buying a managed OpenClaw alternative? Bring a small handover test: one task, a permission boundary and evidence that the result really works.
 - [Approve Claude Code agents from your iPhone](https://blog.shaliach.me/2026-12-31-approve-claude-code-agents-from-iphone/): Approve Claude Code agents from your iPhone: what to review, when to allow once, and how to verify the result. A real Shaliach publishing example.
 - [What is Shaliach AI?](https://blog.shaliach.me/2026-12-28-what-is-shaliach-ai/): Shaliach is a paid product for businesses: a team of Claude Code agents on your own Mac or Linux server, installed by us. What it is and is not.
 - [Can you run an AI agent team from your phone?](https://blog.shaliach.me/2026-12-27-ai-agent-team-from-your-phone/): The team runs on your own Mac or server, and your phone is the remote for messages and approvals. What to check before you rely on it.
@@ -74,6 +75,7 @@ Full text of every post: https://blog.shaliach.me/llms-full.txt
 
 ## Posts in Hebrew
 
+- [חלופה מנוהלת ל-OpenClaw: מבחן המסירה](https://blog.shaliach.me/he/2027-01-01-managed-ai-agents-handover-test/): מחפשים חלופה ל-OpenClaw שמגדירים עבורכם? הגיעו להדגמה עם מבחן מסירה: משימה אחת, הרשאות ברורות וראיה שהתוצאה עובדת.
 - [איך מאשרים סוכני Claude Code מהאייפון?](https://blog.shaliach.me/he/2026-12-31-approve-claude-code-agents-from-iphone/): אישור סוכני Claude Code מהאייפון: מה לבדוק לפני הלחיצה, מתי לבחור אישור חד־פעמי ואיך לוודא שהעבודה הסתיימה. דוגמה אמיתית מצוות Shaliach.
 - [מה זה Shaliach AI (שליח)?](https://blog.shaliach.me/he/2026-12-28-what-is-shaliach-ai/): שליח הוא מוצר בתשלום לעסקים: צוות סוכני Claude Code שרץ על ה-Mac או שרת הלינוקס שלכם, ואנחנו מתקינים. מה הוא עושה ומה לא.
 - [אפשר להפעיל צוות סוכני AI מהטלפון?](https://blog.shaliach.me/he/2026-12-27-ai-agent-team-from-your-phone/): הצוות רץ על המחשב או השרת שלכם, והטלפון הוא השלט להודעות ולאישורים. מה לבדוק לפני שסומכים על זה.
